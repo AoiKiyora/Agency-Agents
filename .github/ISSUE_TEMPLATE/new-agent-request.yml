@@ -1,0 +1,46 @@
+name: Đề xuất agent mới
+description: Đề xuất một agent mới cho The Agency
+labels: ["enhancement", "new-agent"]
+body:
+  - type: input
+    id: agent-name
+    attributes:
+      label: Tên agent
+      placeholder: "ví dụ: Database Engineer"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Nhóm
+      options:
+        - engineering
+        - design
+        - marketing
+        - product
+        - project-management
+        - testing
+        - support
+        - spatial-computing
+        - specialized
+        - strategy
+        - nhóm mới (mô tả bên dưới)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Agent này sẽ làm gì?
+      placeholder: Mô tả chuyên môn của agent, khi nào bạn dùng nó và nó lấp khoảng trống nào.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Ví dụ tình huống sử dụng
+      placeholder: Nêu 2-3 tình huống thực tế mà agent này hữu ích.
+    validations:
+      required: false

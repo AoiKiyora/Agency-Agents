@@ -1,0 +1,27 @@
+name: Báo lỗi
+description: Báo vấn đề với một tệp agent (định dạng, ví dụ hỏng, v.v.)
+labels: ["bug"]
+body:
+  - type: input
+    id: agent-file
+    attributes:
+      label: Tệp agent
+      placeholder: "ví dụ: engineering/engineering-frontend-developer.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Có vấn đề gì?
+      placeholder: Mô tả vấn đề — định dạng hỏng, ví dụ sai, thông tin lỗi thời, v.v.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Đề xuất cách sửa
+      placeholder: Nếu bạn đã có cách sửa, hãy mô tả ở đây.
+    validations:
+      required: false
